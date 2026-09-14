@@ -1,9 +1,16 @@
 # Server Eye
 Welcome to the official Server Eye wiki!
 
+## What is Server Eye?
+Server Eye is a Mod designed for Forge and NeoForge, giving Server Owners the ability to Blacklist Mods via there `modId` to prevent (most) Players with these Mods from joining the Server if they have a blacklisted Mod installed.
+
 ## Guides
-- Setup
+- [Setup](https://github.com/Alexkist/Server-Eye/wiki/Setup)
 - Blacklisting Mods
 - Whitelisting Players
 - Commands
 - LuckPerms Integration
+
+## Download
+[![Modrinth](https://github.com/intergrav/devins-badges/raw/2dc967fc44dc73850eee42c133a55c8ffc5e30cb/assets/cozy/available/modrinth_vector.svg)](https://modrinth.com/mod/server_eye)
+[![GitHub](https://github.com/intergrav/devins-badges/raw/2dc967fc44dc73850eee42c133a55c8ffc5e30cb/assets/cozy/available/github_vector.svg)](https://github.com/Alexkist/Server-Eye/releases)

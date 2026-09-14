@@ -6,7 +6,7 @@ Server Eye is a Mod designed for Forge and NeoForge, giving Server Owners the ab
 
 ## Guides
 - [Setup](https://github.com/Alexkist/Server-Eye/wiki/Setup)
-- Blacklisting Mods
+- [Blacklisting Mods](https://github.com/Alexkist/Server-Eye/wiki)
 - Whitelisting Players
 - Commands
 - LuckPerms Integration

@@ -44,7 +44,15 @@ There are a few ways to get a Mod's `modId`, one being the inbuild Mod Menu with
 </details>
 
 ### Whitelisting Players
+You can Whitelist Players to be ignored by Server Eye's Mod list check by adding them to the `whitelistedPlayers` table. You can see an example on how to add Players below.
 
+```toml
+#Add player names here to whitelist them. Whitelisted players will not be kicked, even if they have blacklisted mods.
+whitelistedPlayers = ["Player1", "Player2"]
+```
+
+> [!NOTE]
+> You can at this time only Whitelist Usernames
 
 # Installing the Mod (Client-side)
 1. Get the Mod from [Modrinth](https://modrinth.com/mod/server_eye) and [Github releases](https://github.com/Alexkist/Server-Eye/releases)

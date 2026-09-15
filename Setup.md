@@ -23,7 +23,7 @@ You can find Server Eye's Config file under `Files` > `config` > `server_eye.com
 ```
 
 ### Blacklisting Mods
-You can Blacklist Mods by adding there `modId` as a String into the `blacklistedMods` table, you can find an example below.
+**You can Blacklist Mods by adding there `modId` as a String into the `blacklistedMods` table**, you can find an example below.
 
 ```toml
 #Add modIds here to blacklist them. Players with these mods will be kicked.
@@ -44,7 +44,7 @@ There are a few ways to get a Mod's `modId`, one being the inbuild Mod Menu with
 </details>
 
 ### Whitelisting Players
-You can Whitelist Players to be ignored by Server Eye's Mod list check by adding them to the `whitelistedPlayers` table. You can see an example on how to add Players below.
+**You can Whitelist Players to be ignored by Server Eye's Mod list check by adding them to the `whitelistedPlayers` table.** You can see an example on how to add Players below.
 
 ```toml
 #Add player names here to whitelist them. Whitelisted players will not be kicked, even if they have blacklisted mods.
@@ -53,6 +53,26 @@ whitelistedPlayers = ["Player1", "Player2"]
 
 > [!NOTE]
 > You can at this time only Whitelist Usernames
+
+### Timeout Seconds
+**The time (in seconds) before a Player is kicked from the Server for timing out.** Setting the value to `0` will disable Timeout Checks.
+
+```toml
+#How many seconds to wait for a player's mod list before kicking them. Set to 0 to disable this check.
+#Range: 0 ~ 300
+timeoutSeconds = 10
+```
+
+> [!IMPORTANT]
+> The timeout feature prevents Players using modified Server Eye Clients from not sending the Mod list to the Server. **Only disable if it is causing problems**
+
+### Log Only mode
+**Disables Players being kicked from the Server**, instead only logging if the Player has Blacklisted Mods to the Console.
+
+```toml
+#If enabled, Players with blacklisted mods will not be kicked, and it will only be logged to the Console.
+logOnly = false
+```
 
 # Installing the Mod (Client-side)
 1. Get the Mod from [Modrinth](https://modrinth.com/mod/server_eye) and [Github releases](https://github.com/Alexkist/Server-Eye/releases)

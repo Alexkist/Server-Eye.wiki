@@ -8,8 +8,8 @@ Server Eye is a Mod designed for Forge and NeoForge, giving Server Owners the ab
 - [Setup](https://github.com/Alexkist/Server-Eye/wiki/Setup)
 - [Blacklisting Mods](https://github.com/Alexkist/Server-Eye/wiki)
 - [Whitelisting Players](https://github.com/Alexkist/Server-Eye/wiki/Setup#whitelisting-players)
-- Commands
-- LuckPerms Integration
+- [Commands](https://github.com/Alexkist/Server-Eye/wiki/Commands)
+- [LuckPerms Integration](https://github.com/Alexkist/Server-Eye/wiki/Commands#luckperms-integration)
 
 ## Download
 [![Modrinth](https://github.com/intergrav/devins-badges/raw/2dc967fc44dc73850eee42c133a55c8ffc5e30cb/assets/cozy/available/modrinth_vector.svg)](https://modrinth.com/mod/server_eye)

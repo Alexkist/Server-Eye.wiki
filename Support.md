@@ -5,7 +5,7 @@ You can see all Support Mod Loaders below.
 
 ## Supported Platforms
 ![forge](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact/supported/forge_vector.svg)
-![neoforge](https://github.com/Alexkist/Server-Eye/blob/1.20.1/docs/assets/neoforge_compat.svg)
+![neoforge](https://github.com/Alexkist/Server-Eye/blob/1.21.1/.github/docs/assets/neoforge_compat.svg)
 
 # Plugins
 I have no plans to support any type of Server Software / Plugin API.

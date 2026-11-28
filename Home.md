@@ -8,12 +8,12 @@ Server Eye is a Mod designed for Fabric and NeoForge giving Server Owners the ab
 Server Eye's client will sent the Client's Mod list to the Server upon connecting, the Server will then compare the `modId`'s to the Blacklist set in the `server_eye.json` file, if a blacklisted mod is found, the Player will be disconnected and asked to remove the mod.
 
 ## Guides
-- [Setup](https://github.com/Alexkist/Server-Eye/wiki/Setup)
-- [Blacklisting Mods](https://github.com/Alexkist/Server-Eye/wiki)
-- [Whitelisting Players](https://github.com/Alexkist/Server-Eye/wiki/Setup#whitelisting-players)
-- [Commands](https://github.com/Alexkist/Server-Eye/wiki/Commands)
-- [LuckPerms Integration](https://github.com/Alexkist/Server-Eye/wiki/Commands#luckperms-integration)
-- [Supported Platforms](https://github.com/Alexkist/Server-Eye/wiki/Support)
+* [Setup](https://github.com/Alexkist/Server-Eye/wiki/Setup)
+  * [Blacklisting Mods](https://github.com/Alexkist/Server-Eye/wiki)
+  * [Whitelisting Players](https://github.com/Alexkist/Server-Eye/wiki/Setup#whitelisting-players)
+* [Commands](https://github.com/Alexkist/Server-Eye/wiki/Commands)
+  * [LuckPerms Integration](https://github.com/Alexkist/Server-Eye/wiki/Commands#luckperms-integration)
+* [Supported Platforms](https://github.com/Alexkist/Server-Eye/wiki/Support)
 
 ## Download
 [![Modrinth](https://github.com/intergrav/devins-badges/raw/2dc967fc44dc73850eee42c133a55c8ffc5e30cb/assets/cozy/available/modrinth_vector.svg)](https://modrinth.com/mod/server_eye/versions)
